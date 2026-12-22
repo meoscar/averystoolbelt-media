@@ -1,17 +1,83 @@
 # Avery's Toolbelt TV - hand-off for Muse
 
-Updated 2026-12-23 00:32 Taiwan by Claude. Rules: the plan amendment (A-I). Season 1 only; link only the videos listed here.
+Updated 2026-12-23 01:01 Taiwan by Claude. Rules: the plan amendment (A-I). Season 1 only; link only the videos listed here.
 
 ## YouTube numbers
 
-- Subscribers: 1 · total views (live counter): 28 · public Season 1 videos: 22
-- YouTube Analytics (data to ~20 Dec, lags 2-3 days): long-form 37 minutes watched (0.6 h) of the 4,000 watch hours needed in 12 months; Shorts 7 views of the 10 million needed in 90 days. The channel is 10 days old.
+- Subscribers: 1 · total views (live counter): 36 · public Season 1 videos: 22
+- Subscribers 1. Long-form 37 min watched (0.6 h of the 4,000 h needed in 12 months); Shorts 7 views (of the 10 M needed in 90 days); Analytics to ~20 Dec; the channel is 10 days old.
 
 ## Claude's own posts (count them in the daily cap)
 
 - One launch Reel per newly public Season 1 episode on Facebook and on Instagram, and one TikTok, at **22:00 Taiwan (08:00 US Central)**. Keep your own posts at least 3 hours away from 22:00 (e.g. before 19:00 or after 01:00 Taiwan).
 
+## First week (24-30 Dec): one clip a day; Claude posts it at 22:00 Taiwan on Facebook, Instagram and TikTok; Muse may reuse each clip on Threads and in Stories with its own hook, at least 3 h away
+
+- **Thu 24 Dec** · 0019 The Draft · "Why is the floor so cold in winter?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/be5a50e1dd65a55a9c6857ab16c911c625f9621a/shorts-social/0019_draft_social_answer_card.mp4 · full episode: https://youtu.be/MHb_YEi6384?t=433
+- **Fri 25 Dec** · 0032 Sunday Dumplings · "Why do some dumplings burst in the pot?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/be5a50e1dd65a55a9c6857ab16c911c625f9621a/shorts-social/0032_dumplings_social_answer_card.mp4 · full episode: https://youtu.be/OEiNByaCENU?t=406
+- **Sat 26 Dec** · 0012 The Puddle · "A clear puddle under the car. Is it just water?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/be5a50e1dd65a55a9c6857ab16c911c625f9621a/shorts-social/0012_puddle_social_answer_card.mp4 · full episode: https://youtu.be/Oc5d177uqYY?t=334
+- **Sun 27 Dec** · 0048 The Crow and the Pitcher · "Why does the water go up when the stones go in?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/be5a50e1dd65a55a9c6857ab16c911c625f9621a/shorts-social/0048_crow_social_answer_card.mp4 · full episode: https://youtu.be/h48GYuX8Qf8?t=361
+- **Mon 28 Dec** · 0031 Too Much Salt · "Can a potato take the salt out of soup?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/be5a50e1dd65a55a9c6857ab16c911c625f9621a/shorts-social/0031_salt_social_answer_card.mp4 · full episode: https://youtu.be/V23JWLLwyt4?t=308
+- **Tue 29 Dec** · 0006 The Chirp · "Which smoke alarm is chirping?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/be5a50e1dd65a55a9c6857ab16c911c625f9621a/shorts-social/0006_chirp_social_answer_card.mp4 · full episode: https://youtu.be/lPTtsOvfGqg?t=245
+- **Wed 30 Dec** · 0030 The Water Runs Clear · "Why is the water cloudy when you wash rice?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/be5a50e1dd65a55a9c6857ab16c911c625f9621a/shorts-social/0030_rice_social_answer_card.mp4 · full episode: https://youtu.be/vtaYmrSu7Ow?t=455
+
 ## Clips ready to use (answer card; facts and safety checked by Claude)
+
+### 0030 The Water Runs Clear - Why is the water cloudy when you wash rice?
+- Clip (9:16, 36 s): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/be5a50e1dd65a55a9c6857ab16c911c625f9621a/shorts-social/0030_rice_social_answer_card.mp4
+- Full episode (answer at this moment): https://youtu.be/vtaYmrSu7Ow?t=455
+- Caption draft (EN): Why is the water cloudy when you wash rice? 🍚 Cold water, swirl, tip it out, again: every time, the water goes milky. Gus says it's milk. It isn't. So Avery keeps a jar of it on the windowsill to find out what it is. The answer is in the full episode on YouTube: Avery's Toolbelt TV, "The Water Runs Clear".
+- 中文: 洗米水為什麼白白濁濁的？答案在 YouTube：搜尋 Avery's Toolbelt TV。
+- Check: PASS, Claude 22 Dec. Facts: the answer is canon the_cloudy_water_is_starch_dust and is not stated; the caption does not say washing stops rice being sticky (that fact's R-1 flag). Safety: cold water only, Mom at the children's side at the sink; the glass jar is held and set on the sill by Mom (glass_grownup_hands); no rice cooker, plug or heat in the clip.
+- Claude posted it: planned: Facebook, Instagram, TikTok on 30 Dec 22:00 Taiwan
+
+### 0006 The Chirp - Which smoke alarm is chirping?
+- Clip (9:16, 34 s): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/be5a50e1dd65a55a9c6857ab16c911c625f9621a/shorts-social/0006_chirp_social_answer_card.mp4
+- Full episode (answer at this moment): https://youtu.be/lPTtsOvfGqg?t=245
+- Caption draft (EN): Which smoke alarm is chirping? 🔔 Two in the morning: one chirp, then a long nothing. Everybody points a different way. Avery says she's the best listener in the house (the grown-ups handle the alarm). The answer is in the full episode on YouTube: Avery's Toolbelt TV, "The Chirp".
+- 中文: 半夜偵煙器嗶一聲，到底是哪一個在叫？答案在 YouTube：搜尋 Avery's Toolbelt TV。
+- Check: PASS, Claude 22 Dec. Facts: canon smoke_alarm_chirp_is_a_warning (one chirp, then a long gap); the caption makes no lifespan or battery claim (smoke_alarm_ten_years). Safety: no ladder, battery or alarm in a child's hands in the clip; the family stands together in the hall with both parents; the alarm is the grown-ups' job.
+- Claude posted it: planned: Facebook, Instagram, TikTok on 29 Dec 22:00 Taiwan
+
+### 0031 Too Much Salt - Can a potato take the salt out of soup?
+- Clip (9:16, 34 s): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/be5a50e1dd65a55a9c6857ab16c911c625f9621a/shorts-social/0031_salt_social_answer_card.mp4
+- Full episode (answer at this moment): https://youtu.be/V23JWLLwyt4?t=308
+- Caption draft (EN): Can a potato take the salt out of soup? 🥔 Everybody has heard the trick. Avery's mom has said it her whole life and never once tried it. So they test it together (the knife part is Mom's). The answer is in the full episode on YouTube: Avery's Toolbelt TV, "Too Much Salt".
+- 中文: 湯太鹹，放一顆馬鈴薯真的能把鹽吸出來嗎？答案在 YouTube：搜尋 Avery's Toolbelt TV。
+- Check: PASS, Claude 22 Dec. Facts: canon salt_does_not_come_back_out - the caption only says the potato trick is tested, never that it works (that fact's R-1 flag). Safety: the pot, the stove and the knife are Mom's ('the knife part's mine'); the children are at the sink end and the table, away from the range; Avery sits on her stool.
+- Claude posted it: planned: Facebook, Instagram, TikTok on 28 Dec 22:00 Taiwan
+
+### 0048 The Crow and the Pitcher - Why does the water go up when the stones go in?
+- Clip (9:16, 36 s): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/be5a50e1dd65a55a9c6857ab16c911c625f9621a/shorts-social/0048_crow_social_answer_card.mp4
+- Full episode (answer at this moment): https://youtu.be/h48GYuX8Qf8?t=361
+- Caption draft (EN): Why does the water go up when the stones go in? 🐦 Avery was sure the old crow story was wrong: stones sink! So the family got out a big plastic jar, she drew a line at the water, and started dropping stones in, one at a time. The line keeps moving. The answer is in the full episode on YouTube: Avery's Toolbelt TV, "The Crow and the Pitcher".
+- 中文: 石頭丟進罐子裡，水為什麼會往上升？答案在 YouTube：搜尋 Avery's Toolbelt TV。
+- Check: PASS, Claude 22 Dec. Facts: the answer is canon the_crow_and_the_pitcher_is_real and is not stated in the caption. Safety: the jar is the big plastic one (glass_grownup_hands); the stones are big, washed, and dropped by Avery (5) at the table with Mom and Dad in the room; Gus is not in the clip and no stone goes near a mouth (nothing_in_mouth); no pot on the range.
+- Claude posted it: planned: Facebook, Instagram, TikTok on 27 Dec 22:00 Taiwan
+
+### 0012 The Puddle - A clear puddle under the car. Is it just water?
+- Clip (9:16, 34 s): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/be5a50e1dd65a55a9c6857ab16c911c625f9621a/shorts-social/0012_puddle_social_answer_card.mp4
+- Full episode (answer at this moment): https://youtu.be/Oc5d177uqYY?t=334
+- Caption draft (EN): A clear puddle under the car. Is it just water? 🚗💧 Avery thinks so. Dad isn't sure: some harmful car fluids have no color at all. So the kids stay on the step, hands off, the dog stays away, and a grown-up finds out. The answer is in the full episode on YouTube: Avery's Toolbelt TV, "The Puddle".
+- 中文: 車子底下一灘透明的水，只是水嗎？答案在 YouTube：搜尋 Avery's Toolbelt TV。
+- Check: PASS, Claude 22 Dec. Facts: canon a_puddle_is_read_by_color_and_place (clear does not mean safe: antifreeze and brake fluid are colorless). Safety: unknown_puddle_rule as shown - the children stay on the house step, hands off, dog away, Dad standing by; nobody touches or sniffs the puddle; the car is parked and off.
+- Claude posted it: planned: Facebook, Instagram, TikTok on 26 Dec 22:00 Taiwan
+
+### 0032 Sunday Dumplings - Why do some dumplings burst in the pot?
+- Clip (9:16, 39 s): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/be5a50e1dd65a55a9c6857ab16c911c625f9621a/shorts-social/0032_dumplings_social_answer_card.mp4
+- Full episode (answer at this moment): https://youtu.be/OEiNByaCENU?t=406
+- Caption draft (EN): Why do some dumplings burst in the pot? 🥟 Gus's giant dumpling, Roger, goes pop. Then Avery's go in: thirty-one come out whole, and the rest are puddles. Was it the fold? (The pot is Kai's mom's job from start to finish.) The answer is in the full episode on YouTube: Avery's Toolbelt TV, "Sunday Dumplings".
+- 中文: 為什麼有些水餃一下鍋就破？答案在 YouTube：搜尋 Avery's Toolbelt TV。
+- Check: PASS, Claude 22 Dec. Facts: the answer is canon the_seal_holds_the_steam_in and is not stated in the caption; 'thirty-one come out whole' is said on screen. Safety: the pot and all the boiling are Kai's mom's; the children sit on stools at the far counter, away from the range (kid_free_zone_at_stove); no knife and nothing hot in a child's hands.
+- Claude posted it: planned: Facebook, Instagram, TikTok on 25 Dec 22:00 Taiwan
+
+### 0019 The Draft - Why is the floor so cold in winter?
+- Clip (9:16, 24 s): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/be5a50e1dd65a55a9c6857ab16c911c625f9621a/shorts-social/0019_draft_social_answer_card.mp4
+- Full episode (answer at this moment): https://youtu.be/MHb_YEi6384?t=433
+- Caption draft (EN): Why is the floor so cold in winter? 🥶 Avery blocked three gaps down by her floor, and it is still cold. So Mom gives her the best draft-finder there is: a strip of tissue. Down low it blows in. Up by the window it blows the wrong way. The answer is in the full episode on YouTube: Avery's Toolbelt TV, "The Draft".
+- 中文: 冬天地板為什麼特別冷？面紙在下面往裡飄、在上面往外飄。答案在 YouTube：搜尋 Avery's Toolbelt TV。
+- Check: PASS, Claude 22 Dec. Facts: the caption says only what the episode shows (three gaps blocked, still cold; the tissue blows in low and out high); the why is canon warm_air_leaves_at_the_top, and the tissue is the flame-free draft-finder that fact asks for. Safety: Mom is beside Avery the whole clip; no flame, heater, ladder or window opening in it.
+- Claude posted it: planned: Facebook, Instagram, TikTok on 24 Dec 22:00 Taiwan
 
 ### 0044 The Map in the Front - What does a cup look like from straight above?
 - Clip (9:16, 16 s): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/c4e6e94fa1d423fced2e4de3d3a4e07acaf64aa2/shorts-social/0044_cup_social_answer_card.mp4
