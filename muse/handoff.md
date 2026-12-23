@@ -1,18 +1,19 @@
 # Avery's Toolbelt TV - hand-off for Muse
 
-Updated 2026-12-23 01:31 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1 only; link only the videos listed here.
+Updated 2026-12-23 16:35 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1 only; link only the videos listed here.
 
 ## YouTube numbers
 
-- Subscribers: 1 · total views (live counter): 36 · public Season 1 videos: 22
-- Subscribers 1. Long-form 37 min watched (0.6 h of the 4,000 h needed in 12 months); Shorts 7 views (of the 10 M needed in 90 days); Analytics to ~20 Dec; the channel is 10 days old.
+- Subscribers: 1 · total views (live counter): 61 · public Season 1 videos: 32
+- Subscribers 1, 61 total views (live counter, 23 Dec 16:36 Taiwan; it was 36 at 01:31). Today 4 Season 1 films and 6 Shorts went public. Analytics runs to ~20 Dec; the channel is 10 days old.
 
 ## Claude's own posts (count them in the daily cap)
 
 - One launch Reel per newly public Season 1 episode on Facebook and on Instagram, and one TikTok, at **22:00 Taiwan (08:00 US Central)**. Keep your own posts at least 3 hours away from 22:00 (e.g. before 19:00 or after 01:00 Taiwan). At 22:35 Claude checks they really went out and writes the links under each clip below; a post that failed is said here and on PR #35.
 
-## First week (24-30 Dec): one clip a day; Claude posts it at 22:00 Taiwan on Facebook, Instagram and TikTok; Muse may reuse each clip on Threads and in Stories with its own hook, at least 3 h away
+## First week (23-30 Dec): one clip a day; Claude posts it at 22:00 Taiwan on Facebook, Instagram and TikTok; Muse may reuse each clip on Threads and in Stories with its own hook, at least 3 h away
 
+- **Wed 23 Dec** · 0042 The Long Word · "How many claps in Pachycephalosaurus?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/70d3f836b27c3ca19ed771dd1091cc57ff2a47c7/shorts-social/0042_claps_social_answer_card.mp4 · full episode: https://youtu.be/_hI8FH4K8Fs?t=349
 - **Thu 24 Dec** · 0019 The Draft · "Why is the floor so cold in winter?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/be5a50e1dd65a55a9c6857ab16c911c625f9621a/shorts-social/0019_draft_social_answer_card.mp4 · full episode: https://youtu.be/MHb_YEi6384?t=433
 - **Fri 25 Dec** · 0032 Sunday Dumplings · "Why do some dumplings burst in the pot?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/be5a50e1dd65a55a9c6857ab16c911c625f9621a/shorts-social/0032_dumplings_social_answer_card.mp4 · full episode: https://youtu.be/OEiNByaCENU?t=406
 - **Sat 26 Dec** · 0012 The Puddle · "A clear puddle under the car. Is it just water?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/be5a50e1dd65a55a9c6857ab16c911c625f9621a/shorts-social/0012_puddle_social_answer_card.mp4 · full episode: https://youtu.be/Oc5d177uqYY?t=334
@@ -93,6 +94,16 @@ Updated 2026-12-23 01:31 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 - Check: PASS, Claude 22 Dec. Facts: the caption says only what the episode shows (three gaps blocked, still cold; the tissue blows in low and out high); the why is canon warm_air_leaves_at_the_top, and the tissue is the flame-free draft-finder that fact asks for. Safety: Mom is beside Avery the whole clip; no flame, heater, ladder or window opening in it.
 - Claude's posts (actual, with links; filled after the 22:35 check): planned: Facebook, Instagram, TikTok on 24 Dec 22:00 Taiwan
 
+### 0042 The Long Word - How many claps in Pachycephalosaurus?
+- ID: 0042-claps-v1 · sha fcd9ccb9053d
+- Clip (9:16, 19 s): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/70d3f836b27c3ca19ed771dd1091cc57ff2a47c7/shorts-social/0042_claps_social_answer_card.mp4
+- Still (9:16 card frame, for a Story link sticker): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/70d3f836b27c3ca19ed771dd1091cc57ff2a47c7/shorts-social/stills/0042_claps_social_answer_card_still.jpg
+- Full episode (answer at this moment): https://youtu.be/_hI8FH4K8Fs?t=349
+- Caption draft (EN): How many claps are in "Pachycephalosaurus"? 🦕 Avery tried to say it all in one breath, and it fell apart. So her mom says it slowly, and Avery claps every time Mom's mouth opens. The answer is in the full episode on YouTube: Avery's Toolbelt TV, "The Long Word".
+- 中文: 「Pachycephalosaurus」這個恐龍名字要拍幾下手？答案在 YouTube：搜尋 Avery's Toolbelt TV。
+- Check: PASS, Claude 23 Dec. Facts: the count is canon pachycephalosaurus_is_thick_headed_lizard and is not stated; the dinosaur in the book is the redrawn one (dome head, two legs). Safety: Avery sits on the rug with Mom beside her; nothing but a book and paper in the picture.
+- Claude's posts (actual, with links; filled after the 22:35 check): planned: Facebook, Instagram, TikTok on 23 Dec 22:00 Taiwan
+
 ### 0044 The Map in the Front - What does a cup look like from straight above?
 - ID: 0044-cup-v1 · sha 15f8857caadd
 - Clip (9:16, 16 s): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/c4e6e94fa1d423fced2e4de3d3a4e07acaf64aa2/shorts-social/0044_cup_social_answer_card.mp4
@@ -107,6 +118,16 @@ Updated 2026-12-23 01:31 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 
 | published | video | link |
 |---|---|---|
+| 2026-12-23 | Car Cartoons for Toddlers: Squishy · Garage #3 | How Do You Find a Soft Tire? | Avery's Toolbelt (9 min) | https://youtu.be/xFXuRDn4bq4 |
+| 2026-12-23 | Rip out page 3 and watch what comes with it | How Books Are Made #Shorts (Short) | https://youtu.be/qEHFWnbf67Q |
+| 2026-12-23 | How Books Are Made: The Torn Page · Reading Room #7 | How Is a Book Put Together? | Avery's Toolbelt (10 min) | https://youtu.be/nF_KKE8SEvc |
+| 2026-12-23 | Dinosaur Names for Kids: The Long Word · Reading Room #3 | Clapping Out a Dinosaur Name (9 min) | https://youtu.be/_hI8FH4K8Fs |
+| 2026-12-23 | Why is there a tire on Gus's face? | Car Cartoon for Toddlers #Shorts (Short) | https://youtu.be/X9UEu4wnobY |
+| 2026-12-23 | Chirp! Everybody points a different way | Smoke Alarm Chirping at Night #Shorts (Short) | https://youtu.be/Tn76wGQV1tk |
+| 2026-12-23 | This smoke alarm is older than Avery | How Long Do Smoke Detectors Last? #Shorts (Short) | https://youtu.be/TRmFEki6bVI |
+| 2026-12-23 | How to Use a Level: Half a Shelf · House #8 | What Is the Bubble Saying? | Avery's Toolbelt (10 min) | https://youtu.be/KSi3DH8GLG0 |
+| 2026-12-23 | Her little brother made friends with the bubble in Dad's level | How to Use a Level #Shorts (Short) | https://youtu.be/I_dbmw4IXJk |
+| 2026-12-23 | She tried the long dinosaur word in one breath. Gus had his own | Dinosaur Names for Kids #Shorts (Short) | https://youtu.be/01Pu4PNCfeU |
 | 2026-12-22 | Which smoke alarm is chirping? Count the wait, then listen at every door #Shorts (Short) | https://youtu.be/zWCdT_Bbg_c |
 | 2026-12-22 | Smoke Alarm Chirping: The Chirp · House #1 | Which Smoke Detector Is Beeping? | Avery's Toolbelt (10 min) | https://youtu.be/lPTtsOvfGqg |
 | 2026-12-22 | Stand over a cup and look straight down. Where did the sides go? | Maps for Kids #Shorts (Short) | https://youtu.be/kp78HTVLaEY |
