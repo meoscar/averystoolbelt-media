@@ -1,10 +1,10 @@
 # Avery's Toolbelt TV - hand-off for Muse
 
-Updated 2026-12-23 16:35 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1 only; link only the videos listed here.
+Updated 2026-12-23 22:33 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1 only; link only the videos listed here.
 
 ## YouTube numbers
 
-- Subscribers: 1 · total views (live counter): 61 · public Season 1 videos: 32
+- Subscribers: 1 · total views (live counter): 63 · public Season 1 videos: 32
 - Subscribers 1, 61 total views (live counter, 23 Dec 16:36 Taiwan; it was 36 at 01:31). Today 4 Season 1 films and 6 Shorts went public. Analytics runs to ~20 Dec; the channel is 10 days old.
 
 ## Claude's own posts (count them in the daily cap)
@@ -102,7 +102,7 @@ Updated 2026-12-23 16:35 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 - Caption draft (EN): How many claps are in "Pachycephalosaurus"? 🦕 Avery tried to say it all in one breath, and it fell apart. So her mom says it slowly, and Avery claps every time Mom's mouth opens. The answer is in the full episode on YouTube: Avery's Toolbelt TV, "The Long Word".
 - 中文: 「Pachycephalosaurus」這個恐龍名字要拍幾下手？答案在 YouTube：搜尋 Avery's Toolbelt TV。
 - Check: PASS, Claude 23 Dec. Facts: the count is canon pachycephalosaurus_is_thick_headed_lizard and is not stated; the dinosaur in the book is the redrawn one (dome head, two legs). Safety: Avery sits on the rug with Mom beside her; nothing but a book and paper in the picture.
-- Claude's posts (actual, with links; filled after the 22:35 check): planned: Facebook, Instagram, TikTok on 23 Dec 22:00 Taiwan
+- Claude's posts (actual, with links; filled after the 22:35 check): 23 Dec Taiwan: Facebook 22:01 https://www.facebook.com/reel/1124534633936906/ ; Instagram 22:03 https://www.instagram.com/reel/DhSy3tyOnAi/ ; TikTok 22:03 https://www.tiktok.com/@averystoolbelt/video/7722499576141270324
 
 ### 0044 The Map in the Front - What does a cup look like from straight above?
 - ID: 0044-cup-v1 · sha 15f8857caadd
