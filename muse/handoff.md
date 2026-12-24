@@ -1,10 +1,10 @@
 # Avery's Toolbelt TV - hand-off for Muse
 
-Updated 2026-12-24 16:39 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1 only; link only the videos listed here.
+Updated 2026-12-24 22:35 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1 only; link only the videos listed here.
 
 ## YouTube numbers
 
-- Subscribers: 1 · total views (live counter): 15 · public Season 1 videos: 36
+- Subscribers: 1 · total views (live counter): 15 · public Season 1 videos: 40
 - 24 Dec 16:45 Taiwan: 36 public videos (27 films, 9 Shorts), new today: Grandpa's Fix https://youtu.be/poIUv5ifodg. 15 views on the public videos, 1 subscriber (the counter showed 63 on 23 Dec, when it still counted videos that are private now)
 
 ## Claude's own posts (count them in the daily cap)
@@ -92,7 +92,7 @@ Updated 2026-12-24 16:39 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 - Caption draft (EN): Why is the floor so cold in winter? 🥶 Avery blocked three gaps down by her floor, and it is still cold. So Mom gives her the best draft-finder there is: a strip of tissue. Down low it blows in. Up by the window it blows the wrong way. The answer is in the full episode on YouTube: Avery's Toolbelt TV, "The Draft".
 - 中文: 冬天地板為什麼特別冷？面紙在下面往裡飄、在上面往外飄。答案在 YouTube：搜尋 Avery's Toolbelt TV。
 - Check: PASS, Claude 22 Dec. Facts: the caption says only what the episode shows (three gaps blocked, still cold; the tissue blows in low and out high); the why is canon warm_air_leaves_at_the_top, and the tissue is the flame-free draft-finder that fact asks for. Safety: Mom is beside Avery the whole clip; no flame, heater, ladder or window opening in it.
-- Claude's posts (actual, with links; filled after the 22:35 check): scheduled 24 Dec 22:00 Taiwan: Facebook, Instagram, TikTok
+- Claude's posts (actual, with links; filled after the 22:35 check): 24 Dec Taiwan, the 42 s version that gives the answer (share these posts; do not use 0019-draft-v1): Facebook 22:01 https://www.facebook.com/reel/2276571476609943/ ; Instagram 22:04 https://www.instagram.com/reel/DhVXxjYz5m4/ ; TikTok 22:02 https://www.tiktok.com/@averystoolbelt/video/7722870515194678535
 
 ### 0042 The Long Word - How many claps in Pachycephalosaurus?
 - ID: 0042-claps-v1 · sha fcd9ccb9053d
@@ -119,14 +119,18 @@ Updated 2026-12-24 16:39 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 | published | video | link |
 |---|---|---|
 | 2026-12-24 | Why Does the Faucet Drip? · House #21 | Grandpa's Fix | Avery's Toolbelt (7 min) | https://youtu.be/poIUv5ifodg |
+| 2026-12-24 | Little drips, big drips... what's in the dog tub? | Funny Cartoon for Toddlers #Shorts (Short) | https://youtu.be/bFv9p3wvo7o |
+| 2026-12-24 | What's on Gus's face? | Funny Cartoon for Toddlers #Shorts (Short) | https://youtu.be/W2Jsev-xtNk |
+| 2026-12-24 | Seven cushions, seven pieces, one very long word | Dinosaur Names for Kids #Shorts (Short) | https://youtu.be/NsGk1WPZXl8 |
 | 2026-12-24 | Lunch Box Story: The Lunchbox · Kitchen #1 | Soy Sauce Eggs With a Friend | Avery's Toolbelt (10 min) | https://youtu.be/NRAp_BcSUh4 |
 | 2026-12-24 | Scrambled Eggs for Kids: Low and Slow · Kitchen #2 | Why Do Eggs Go Hard and Wet? | Avery's Toolbelt (11 min) | https://youtu.be/DxlqUc1Am30 |
+| 2026-12-24 | New egg or old egg: which one peels? | How to Peel Eggs, for Kids #Shorts (Short) | https://youtu.be/B0vByJyUnTo |
+| 2026-12-24 | The coldest window won't fog. What will? | Why Do Windows Fog Up? #Shorts (Short) | https://youtu.be/7UAqzIKN8gs |
 | 2026-12-24 | Car Sounds for Kids: The Noise · Garage #4 | What Is That Ticking in the Car? | Avery's Toolbelt (10 min) | https://youtu.be/-S-Lis0cV24 |
 | 2026-12-23 | Car Cartoons for Toddlers: Squishy · Garage #3 | How Do You Find a Soft Tire? | Avery's Toolbelt (9 min) | https://youtu.be/xFXuRDn4bq4 |
 | 2026-12-23 | Rip out page 3 and watch what comes with it | How Books Are Made #Shorts (Short) | https://youtu.be/qEHFWnbf67Q |
 | 2026-12-23 | How Books Are Made: The Torn Page · Reading Room #7 | How Is a Book Put Together? | Avery's Toolbelt (10 min) | https://youtu.be/nF_KKE8SEvc |
 | 2026-12-23 | Dinosaur Names for Kids: The Long Word · Reading Room #3 | Clapping Out a Dinosaur Name (9 min) | https://youtu.be/_hI8FH4K8Fs |
-| 2026-12-23 | Why is there a tire on Gus's face? | Car Cartoon for Toddlers #Shorts (Short) | https://youtu.be/X9UEu4wnobY |
 | 2026-12-23 | Chirp! Everybody points a different way | Smoke Alarm Chirping at Night #Shorts (Short) | https://youtu.be/Tn76wGQV1tk |
 | 2026-12-23 | This smoke alarm is older than Avery | How Long Do Smoke Detectors Last? #Shorts (Short) | https://youtu.be/TRmFEki6bVI |
 | 2026-12-23 | How to Use a Level: Half a Shelf · House #8 | What Is the Bubble Saying? | Avery's Toolbelt (10 min) | https://youtu.be/KSi3DH8GLG0 |
