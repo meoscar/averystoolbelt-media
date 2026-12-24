@@ -1,11 +1,11 @@
 # Avery's Toolbelt TV - hand-off for Muse
 
-Updated 2026-12-23 22:33 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1 only; link only the videos listed here.
+Updated 2026-12-24 16:39 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1 only; link only the videos listed here.
 
 ## YouTube numbers
 
-- Subscribers: 1 · total views (live counter): 63 · public Season 1 videos: 32
-- Subscribers 1, 61 total views (live counter, 23 Dec 16:36 Taiwan; it was 36 at 01:31). Today 4 Season 1 films and 6 Shorts went public. Analytics runs to ~20 Dec; the channel is 10 days old.
+- Subscribers: 1 · total views (live counter): 15 · public Season 1 videos: 36
+- 24 Dec 16:45 Taiwan: 36 public videos (27 films, 9 Shorts), new today: Grandpa's Fix https://youtu.be/poIUv5ifodg. 15 views on the public videos, 1 subscriber (the counter showed 63 on 23 Dec, when it still counted videos that are private now)
 
 ## Claude's own posts (count them in the daily cap)
 
@@ -92,7 +92,7 @@ Updated 2026-12-23 22:33 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 - Caption draft (EN): Why is the floor so cold in winter? 🥶 Avery blocked three gaps down by her floor, and it is still cold. So Mom gives her the best draft-finder there is: a strip of tissue. Down low it blows in. Up by the window it blows the wrong way. The answer is in the full episode on YouTube: Avery's Toolbelt TV, "The Draft".
 - 中文: 冬天地板為什麼特別冷？面紙在下面往裡飄、在上面往外飄。答案在 YouTube：搜尋 Avery's Toolbelt TV。
 - Check: PASS, Claude 22 Dec. Facts: the caption says only what the episode shows (three gaps blocked, still cold; the tissue blows in low and out high); the why is canon warm_air_leaves_at_the_top, and the tissue is the flame-free draft-finder that fact asks for. Safety: Mom is beside Avery the whole clip; no flame, heater, ladder or window opening in it.
-- Claude's posts (actual, with links; filled after the 22:35 check): planned: Facebook, Instagram, TikTok on 24 Dec 22:00 Taiwan
+- Claude's posts (actual, with links; filled after the 22:35 check): scheduled 24 Dec 22:00 Taiwan: Facebook, Instagram, TikTok
 
 ### 0042 The Long Word - How many claps in Pachycephalosaurus?
 - ID: 0042-claps-v1 · sha fcd9ccb9053d
@@ -118,6 +118,10 @@ Updated 2026-12-23 22:33 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 
 | published | video | link |
 |---|---|---|
+| 2026-12-24 | Why Does the Faucet Drip? · House #21 | Grandpa's Fix | Avery's Toolbelt (7 min) | https://youtu.be/poIUv5ifodg |
+| 2026-12-24 | Lunch Box Story: The Lunchbox · Kitchen #1 | Soy Sauce Eggs With a Friend | Avery's Toolbelt (10 min) | https://youtu.be/NRAp_BcSUh4 |
+| 2026-12-24 | Scrambled Eggs for Kids: Low and Slow · Kitchen #2 | Why Do Eggs Go Hard and Wet? | Avery's Toolbelt (11 min) | https://youtu.be/DxlqUc1Am30 |
+| 2026-12-24 | Car Sounds for Kids: The Noise · Garage #4 | What Is That Ticking in the Car? | Avery's Toolbelt (10 min) | https://youtu.be/-S-Lis0cV24 |
 | 2026-12-23 | Car Cartoons for Toddlers: Squishy · Garage #3 | How Do You Find a Soft Tire? | Avery's Toolbelt (9 min) | https://youtu.be/xFXuRDn4bq4 |
 | 2026-12-23 | Rip out page 3 and watch what comes with it | How Books Are Made #Shorts (Short) | https://youtu.be/qEHFWnbf67Q |
 | 2026-12-23 | How Books Are Made: The Torn Page · Reading Room #7 | How Is a Book Put Together? | Avery's Toolbelt (10 min) | https://youtu.be/nF_KKE8SEvc |
