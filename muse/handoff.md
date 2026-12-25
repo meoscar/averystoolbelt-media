@@ -1,11 +1,11 @@
 # Avery's Toolbelt TV - hand-off for Muse
 
-Updated 2026-12-25 18:05 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1, Season 2, songs and music are all public again (owner, 24 Dec); link only the videos listed here.
+Updated 2026-12-25 22:23 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1, Season 2, songs and music are all public again (owner, 24 Dec); link only the videos listed here.
 
 ## YouTube numbers
 
-- Subscribers: 1 · total views (live counter): 55 · public videos: 76
-- 25 Dec 18:05 Taiwan: Betsy's Bandage (Season 2 look) is public, https://youtu.be/R8oDxoCIFx8; also new today: The List, Nine Percent, The Word She Skipped, The Full Basket, Belling the Cat.
+- Subscribers: 1 · total views (live counter): 55 · public videos: 79
+- Subscribers: 1 · total views (live counter): 55 · public videos: 79
 
 ## Claude's own posts (count them in the daily cap)
 
@@ -93,7 +93,7 @@ Updated 2026-12-25 18:05 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 - Caption draft (EN): Every parent knows a kid who would do this. 🦕 Gus scratched the family's old green car, so he put a dinosaur bandage on it. Then his sister said: if there are LOTS of them, Dad will never find the real one. Can you spot it before Dad does?
 - 中文: 孩子把刮傷的車貼滿恐龍 OK 繃。你能比爸爸先找到真的那一張嗎？完整故事在 YouTube：Avery's Toolbelt TV。
 - Check: PASS, Claude 25 Dec. The clip GIVES the answer (Dad peels the real one, the scratch is under it). Every shot is from the cleared film 386a5017da7b; the shot of Gus's sore hand is left out. Safety: the car is parked and off, the children stand at its side, Dad is there.
-- Claude's posts (actual, with links; filled after the 22:35 check): planned: Facebook, Instagram, TikTok on 25 Dec 22:00 Taiwan
+- Claude's posts (actual, with links; filled after the 22:35 check): 25 Dec 22:01 Taiwan: Facebook https://www.facebook.com/reel/2366501403891990/ , Instagram https://www.instagram.com/reel/DhX8b_XS29H/ , TikTok https://tiktok.com/@averystoolbelt/video/7723241490713070900
 
 ### 0019 The Draft - Why is the floor so cold in winter?
 - ID: 0019-draft-v1 · sha 15e99a07b579
@@ -133,8 +133,11 @@ Updated 2026-12-25 18:05 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 | 2026-12-25 | Water Freezing Experiment: Nine Percent · House #2 | Does Water Grow When It Freezes? (10 min) | https://youtu.be/VMx0ruqbGv4 |
 | 2026-12-25 | Car Cartoons for Kids: The List · Garage #2 | Why Won't the Headlight Come On? | Avery's Toolbelt (11 min) | https://youtu.be/TFRTc69VukI |
 | 2026-12-25 | Why Is the Car Covered in Dinosaurs? | Betsy's Bandage | Avery's Toolbelt (16 min) | https://youtu.be/R8oDxoCIFx8 |
+| 2026-12-25 | Five, Eleven, a Hundred! Gus Counts Dinosaurs | Funny Kids Cartoon (Short) | https://youtu.be/Pw_HEQg5V3U |
 | 2026-12-25 | Bedtime Story for Kids: The Word She Skipped · Reading Room #1 | Which Word Did Mom Skip? (10 min) | https://youtu.be/FJbUr2tOa0A |
 | 2026-12-25 | Dryer Not Drying Clothes? The Full Basket · House #5 | Where Does the Wet Go? | Avery's Toolbelt (10 min) | https://youtu.be/7Iqg7BjlW5Y |
+| 2026-12-25 | Why Did the Red Shovel Turn Orange? | Why Metal Rusts, for Kids (Short) | https://youtu.be/5oCY5LYxBN4 |
+| 2026-12-25 | Which Dinosaur Is the Real One? | Car Cartoon for Kids (Short) | https://youtu.be/19_jwhZCFi8 |
 | 2026-12-24 | Why Does the Faucet Drip? · House #21 | Grandpa's Fix | Avery's Toolbelt (7 min) | https://youtu.be/poIUv5ifodg |
 | 2026-12-24 | Little drips, big drips... what's in the dog tub? | Funny Cartoon for Toddlers #Shorts (Short) | https://youtu.be/bFv9p3wvo7o |
 | 2026-12-24 | What's on Gus's face? | Funny Cartoon for Toddlers #Shorts (Short) | https://youtu.be/W2Jsev-xtNk |
@@ -175,14 +178,14 @@ Updated 2026-12-25 18:05 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 | 2026-12-21 | Cozy Cafe Jazz for Kids & Families | Snowy Cafe Morning | 1 Hour | Avery's Toolbelt (60 min) | https://youtu.be/W6_r8Q9UTIU |
 | 2026-12-21 | Bedtime Music for Kids to Sleep | 1 Hour of Snowy Night Lullabies | Avery's Toolbelt (60 min) | https://youtu.be/F4j7rj7GSAg |
 | 2026-12-20 | Twinkle Twinkle Little Star | Bedtime Nursery Rhyme | Kids Songs (Short) | https://youtu.be/zPffe4wk9-I |
-| 2026-12-20 | Twinkle Twinkle Little Star | Bedtime Nursery Rhyme | Kids Songs (Short) | https://youtu.be/zPffe4wk9-I |
 | 2026-12-20 | Dry Brine Turkey: Two Grandmothers · Kitchen #9 | Why Salt the Turkey Early? | Avery's Toolbelt (9 min) | https://youtu.be/lyhoDvrmnIg |
 | 2026-12-20 | Reading Aloud for Kids: Out Loud · Reading Room #6 | Where Do You Stop? | Avery's Toolbelt (10 min) | https://youtu.be/gBqGzYZJqmc |
 | 2026-12-20 | Puppy Song for Kids: One Cold Nose | Snuggle Time Nursery Rhyme | Kids Songs (Short) | https://youtu.be/cWIB2jBggOY |
-| 2026-12-20 | Puppy Song for Kids: One Cold Nose | Snuggle Time Nursery Rhyme | Kids Songs (Short) | https://youtu.be/cWIB2jBggOY |
+| 2026-12-20 | Gus Keeps Fixing the Little Snowman. Where Did He Go? | Snowman Story for Kids #Shorts (Short) | https://youtu.be/Ws4kBx0soX8 |
 | 2026-12-20 | Where's Betsy? The Car Is Under a Snow Hill! | Snow Story for Kids #Shorts (Short) | https://youtu.be/ROFcXpg-TSU |
 | 2026-12-20 | Cold Sesame Noodles: Cold Noodles · Kitchen #7 | Taiwanese Noodles for a Hot Day | Avery's Toolbelt (10 min) | https://youtu.be/QlZWvz9EBrc |
 | 2026-12-20 | What to Do If You Smell Gas: Somebody Smells Gas · House #6 | Everybody Outside! | Avery's Toolbelt (11 min) | https://youtu.be/KfXEoeN3MOc |
+| 2026-12-20 | A Visitor With a Light on His Head... and Dad's Boots? | A Christmas Carol for Kids #Shorts (Short) | https://youtu.be/6LCFeIVBclc |
 | 2026-12-19 | Washing Rice Until Clear: The Water Runs Clear · Kitchen #3 | Why Do We Wash Rice? (10 min) | https://youtu.be/vtaYmrSu7Ow |
 | 2026-12-19 | Torque Wrench for Kids: Two Ways to Tighten · Garage #10 | How Tight Is Enough? | Avery's Toolbelt (10 min) | https://youtu.be/hKfQSILgaoA |
 | 2026-12-19 | Fire Safety for Preschoolers: Two Minutes · House #3 | Practicing a Family Fire Drill (9 min) | https://youtu.be/bCrICPHvLEw |
