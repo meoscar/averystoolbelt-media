@@ -1,11 +1,11 @@
 # Avery's Toolbelt TV - hand-off for Muse
 
-Updated 2026-12-28 10:35 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1, Season 2, songs and music are all public again (owner, 24 Dec); link only the videos listed here.
+Updated 2026-12-28 22:35 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1, Season 2, songs and music are all public again (owner, 24 Dec); link only the videos listed here.
 
 ## YouTube numbers
 
+- Subscribers: 1 · total views (live counter): 74 · public videos: 91
 - Subscribers: 1 · total views (live counter): 72 · public videos: 88
-
 
 ## Claude's own posts (count them in the daily cap)
 
@@ -126,7 +126,7 @@ Updated 2026-12-28 10:35 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 - Caption draft (EN): "I was talking." "I was listening, honey." 💛 A little brother is shushed because of a chair. Then his sister puts her chin on the table, says sorry, and asks to hear the news now.
 - 中文: 「我剛剛在講話。」「我有在聽喔，寶貝。」弟弟被噓了一聲，後來姊姊跟他說對不起。完整故事在 YouTube：Avery's Toolbelt TV。
 - Check: PASS, Claude 26 Dec. A FEELING clip (owner d1226-01): a whole small scene, no puzzle, no moral. Three readers, 0 MUST. Safety: indoors, a kitchen table, Mom beside them.
-- Claude's posts (actual, with links; filled after the 22:35 check): planned: Facebook, Instagram, TikTok on 28 Dec 22:00 Taiwan (all three scheduled)
+- Claude's posts (actual, with links; filled after the 22:35 check): 28 Dec Taiwan: Facebook 22:03 https://www.facebook.com/reel/28967101029635191/ ; Instagram 22:09 https://www.instagram.com/reel/DhfrVP7xIZi/ ; TikTok 22:05 https://tiktok.com/@averystoolbelt/video/7724355533683297542
 
 ### 0048 The Crow and the Pitcher - Why does the water go up?
 - ID: 0048-crow-v2 · sha f3f74d151ff3
@@ -202,6 +202,9 @@ Updated 2026-12-28 10:35 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 
 | published | video | link |
 |---|---|---|
+| 2026-12-28 | What's Beeping at 2 in the Morning? Listen at the Doors | Funny Kids Cartoon #Shorts (Short) | https://youtu.be/tEca_apz9G8 |
+| 2026-12-28 | "Mine looks like a baby made it." Then she sees her grandma's fridge | Kids Cartoon #Shorts (Short) | https://youtu.be/ilabEn6409Q |
+| 2026-12-28 | "Okay. We Wait for Gus." Saying Good Night to an Old Car | Kids Cartoon #Shorts (Short) | https://youtu.be/7AzllbcTngE |
 | 2026-12-27 | "Can the Horse Come In?" What's REALLY in the Wall? | Funny Kids Cartoon #Shorts (Short) | https://youtu.be/uxMik-poztA |
 | 2026-12-27 | "You Can't Read It Yet, and You Caught It." | Bedtime Story Cartoon for Kids #Shorts (Short) | https://youtu.be/LY3c6pKT3S4 |
 | 2026-12-27 | "I Yelled and Yelled. Nobody Came." Kai's First Supper at Ah-ma's | Kids Cartoon #Shorts (Short) | https://youtu.be/JpGMfpuBLdM |
