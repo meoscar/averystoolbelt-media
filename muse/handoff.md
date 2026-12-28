@@ -1,17 +1,17 @@
 # Avery's Toolbelt TV - hand-off for Muse
 
-Updated 2026-12-27 12:48 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1, Season 2, songs and music are all public again (owner, 24 Dec); link only the videos listed here.
+Updated 2026-12-28 10:35 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1, Season 2, songs and music are all public again (owner, 24 Dec); link only the videos listed here.
 
 ## YouTube numbers
 
-- Subscribers: 1 · total views (live counter): 62 · public videos: 85
+- Subscribers: 1 · total views (live counter): 72 · public videos: 88
 
 
 ## Claude's own posts (count them in the daily cap)
 
 - One launch Reel per newly public episode on Facebook and on Instagram, and one TikTok, at **22:00 Taiwan (08:00 US Central)**. Keep your own posts at least 3 hours away from 22:00 (e.g. before 19:00 or after 01:00 Taiwan). At 22:35 Claude checks they really went out and writes the links under each clip below; a post that failed is said here and on PR #35.
 
-## This week and next (23 Dec-9 Jan): one clip a day; Claude posts it at 22:00 Taiwan on Facebook, Instagram and TikTok; Muse may reuse each clip on Threads and in Stories with its own hook, at least 3 h away
+## First week (23 Dec-3 Jan): one clip a day; Claude posts it at 22:00 Taiwan on Facebook, Instagram and TikTok; Muse may reuse each clip on Threads and in Stories with its own hook, at least 3 h away
 
 - **Wed 23 Dec** · 0042 The Long Word · "How many claps in Pachycephalosaurus?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/70d3f836b27c3ca19ed771dd1091cc57ff2a47c7/shorts-social/0042_claps_social_answer_card.mp4 · full episode: https://youtu.be/_hI8FH4K8Fs?t=349
 - **Thu 24 Dec** · 0019 The Draft · "Why is the floor so cold in winter?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/be5a50e1dd65a55a9c6857ab16c911c625f9621a/shorts-social/0019_draft_social_answer_card.mp4 · full episode: https://youtu.be/MHb_YEi6384?t=433
@@ -19,13 +19,74 @@ Updated 2026-12-27 12:48 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 - **Sat 26 Dec** · 0012 The Puddle · "What is the puddle under the car?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/56e3e71057d3e5e1d5a1ef4324edb2c4853dc2fa/shorts-social/0012_puddle_answer.mp4 · full episode: https://youtu.be/Oc5d177uqYY
 - **Sun 27 Dec** · 0048 The Crow and the Pitcher · "Why does the water go up?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/eb488a7d7cda237da5da94e5ede0bdc68e6347bc/shorts-social/0048_crow_answer.mp4 · full episode: https://youtu.be/h48GYuX8Qf8
 - **Mon 28 Dec** · 0026 The Sound in the Wall · "What does a little brother need to hear?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/9662a9d2e2775278e48972baf07c0b09a35a39b7/shorts-social/0026_i_was_talking.mp4 · full episode: https://youtu.be/v-7qpVTZY7c
-- **Tue 29 Dec** · 0040 The Word She Skipped · "Mom got caught!" (25 s) · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/8166d614fe916afc66e3fb28693f76463bc097fb/shorts-social/0040_mom_got_caught.mp4 · full episode: https://youtu.be/FJbUr2tOa0A
-- **Wed 30 Dec** · 0060 The Biggest Thank-You · "Too wobbly to send?" (19 s) · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/8166d614fe916afc66e3fb28693f76463bc097fb/shorts-social/0060_too_wobbly.mp4 · full episode: https://youtu.be/31wDXaQj2TM
-- **Thu 31 Dec** · 0032 Sunday Dumplings · "This dumpling is Roger." (33 s) · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/8166d614fe916afc66e3fb28693f76463bc097fb/shorts-social/0032_this_dumpling_is_roger.mp4 · full episode: https://youtu.be/OEiNByaCENU
-- **From 1 Jan, one every evening:** 1 Jan 0056 (He yelled. Nobody moved.) · 2 Jan 0006 (What's beeping?) · 3 Jan Betsy (Dad missed it.) · 4 Jan 0026 (Can the horse come in?) · 7 Jan 0016 (Gus won't let go.) · 9 Jan 0012 (She yelled. He came.). Links here the day before.
-- The older answer-card clips below (0031 potato, 0030 rice, 0006 chirp, 0032 dumplings) are no longer on Claude's list: free for Muse, on Threads and in Stories, any day at least 3 h from 22:00.
+- **Tue 29 Dec** · 0040 The Word She Skipped · "Who caught Mom skipping a page?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/8166d614fe916afc66e3fb28693f76463bc097fb/shorts-social/0040_mom_got_caught.mp4 · full episode: https://youtu.be/FJbUr2tOa0A
+- **Wed 30 Dec** · 0060 The Biggest Thank You · "Is her card too wobbly to send?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/8166d614fe916afc66e3fb28693f76463bc097fb/shorts-social/0060_too_wobbly.mp4 · full episode: https://youtu.be/31wDXaQj2TM
+- **Thu 31 Dec** · 0032 Sunday Dumplings · "What happens to a dumpling named Roger?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/8166d614fe916afc66e3fb28693f76463bc097fb/shorts-social/0032_this_dumpling_is_roger.mp4 · full episode: https://youtu.be/OEiNByaCENU
+- **Fri 1 Jan** · 0056 Supper, Ah-ma! · "He yelled SUPPER. Why did nobody come?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/58a7ebb447c99c04b609fc57acff1fc27d2287cb/shorts-social/0056_he_yelled_nobody_moved.mp4 · full episode: https://youtu.be/5sbD6DBZHp4
+- **Sat 2 Jan** · 0006 The Chirp · "What is beeping at two in the morning?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/58a7ebb447c99c04b609fc57acff1fc27d2287cb/shorts-social/0006_whats_beeping.mp4 · full episode: https://youtu.be/lPTtsOvfGqg
+- **Sun 3 Jan** · Betsy's Bandage (Season 2 look) · "What does Dad say when he missed it?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/58a7ebb447c99c04b609fc57acff1fc27d2287cb/shorts-social/betsy_dad_missed_it.mp4 · full episode: https://youtu.be/R8oDxoCIFx8
 
 ## Clips ready to use (answer card; facts and safety checked by Claude)
+
+### Betsy's Bandage (Season 2 look) - What does Dad say when he missed it?
+- ID: betsy-missed-v1 · sha 38bcb8e015f0
+- Clip (9:16, 17 s): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/58a7ebb447c99c04b609fc57acff1fc27d2287cb/shorts-social/betsy_dad_missed_it.mp4
+- Still (9:16 card frame, for a Story link sticker): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/58a7ebb447c99c04b609fc57acff1fc27d2287cb/shorts-social/stills/betsy_dad_missed_it_cover.jpg
+- Full episode (answer at this moment): https://youtu.be/R8oDxoCIFx8
+- Caption draft (EN): "I said look, Dad." "...You did. I'm sorry." 💛 Whole story on YouTube: Avery's Toolbelt TV
+- 中文: 「爸，我有叫你看。」「……有。對不起。」完整故事在 YouTube：Avery's Toolbelt TV。
+- Check: PASS, Claude 27 Dec: this Short is cleared (picture, look and flow read, 0 must-fix); its words are lines from the film.
+- Claude's posts (actual, with links; filled after the 22:35 check): planned: Facebook, Instagram, TikTok on 3 Jan 22:00 Taiwan (all three scheduled)
+
+### 0006 The Chirp - What is beeping at two in the morning?
+- ID: 0006-beeping-v1 · sha d89a5d8687ee
+- Clip (9:16, 30 s): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/58a7ebb447c99c04b609fc57acff1fc27d2287cb/shorts-social/0006_whats_beeping.mp4
+- Still (9:16 card frame, for a Story link sticker): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/58a7ebb447c99c04b609fc57acff1fc27d2287cb/shorts-social/stills/0006_whats_beeping_cover.jpg
+- Full episode (answer at this moment): https://youtu.be/lPTtsOvfGqg
+- Caption draft (EN): What's beeping at 2 a.m.? A smoke alarm. And then... her little brother. 😴 Whole story on YouTube: Avery's Toolbelt TV
+- 中文: 半夜兩點，家裡有東西嗶了一聲。原來是偵煙器。最後，弟弟在睡夢中也「嗶」了一聲。完整故事在 YouTube：Avery's Toolbelt TV。
+- Check: PASS, Claude 27 Dec: this Short is cleared (picture, look and flow read, 0 must-fix); its words are lines from the film.
+- Claude's posts (actual, with links; filled after the 22:35 check): planned: Facebook, Instagram, TikTok on 2 Jan 22:00 Taiwan (all three scheduled)
+
+### 0056 Supper, Ah-ma! - He yelled SUPPER. Why did nobody come?
+- ID: 0056-supper-v1 · sha 76ca41649798
+- Clip (9:16, 31 s): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/58a7ebb447c99c04b609fc57acff1fc27d2287cb/shorts-social/0056_he_yelled_nobody_moved.mp4
+- Still (9:16 card frame, for a Story link sticker): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/58a7ebb447c99c04b609fc57acff1fc27d2287cb/shorts-social/stills/0056_he_yelled_nobody_moved_cover.jpg
+- Full episode (answer at this moment): https://youtu.be/5sbD6DBZHp4
+- Caption draft (EN): He yelled "SUPPER!" and nobody came. Then his grandma tried the word. 💛 Whole story on YouTube: Avery's Toolbelt TV
+- 中文: 「我喊了又喊，都沒有人來。」後來，阿嬤自己說了那個字。完整故事在 YouTube：Avery's Toolbelt TV。
+- Check: PASS, Claude 27 Dec: this Short is cleared (picture, look and flow read, 0 must-fix); its words are lines from the film.
+- Claude's posts (actual, with links; filled after the 22:35 check): planned: Facebook, Instagram, TikTok on 1 Jan 22:00 Taiwan (all three scheduled)
+
+### 0032 Sunday Dumplings - What happens to a dumpling named Roger?
+- ID: 0032-roger-v1 · sha 5b24e3dc8048
+- Clip (9:16, 33 s): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/8166d614fe916afc66e3fb28693f76463bc097fb/shorts-social/0032_this_dumpling_is_roger.mp4
+- Still (9:16 card frame, for a Story link sticker): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/8166d614fe916afc66e3fb28693f76463bc097fb/shorts-social/stills/0032_roger_cover.jpg
+- Full episode (answer at this moment): https://youtu.be/OEiNByaCENU
+- Caption draft (EN): He made one dumpling bigger than everybody else's and named it Roger. 🥟 Then Roger went in the pot. Whole story on YouTube: Avery's Toolbelt TV
+- 中文: 他包了一顆比大家都大的水餃，還幫它取名叫 Roger。完整故事在 YouTube：Avery's Toolbelt TV。
+- Check: PASS, Claude 27 Dec: this Short is cleared (picture, look and flow read, 0 must-fix); its words are lines from the film.
+- Claude's posts (actual, with links; filled after the 22:35 check): planned: Facebook, Instagram, TikTok on 31 Dec 22:00 Taiwan (all three scheduled)
+
+### 0060 The Biggest Thank You - Is her card too wobbly to send?
+- ID: 0060-wobbly-v1 · sha b6fd13359351
+- Clip (9:16, 19 s): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/8166d614fe916afc66e3fb28693f76463bc097fb/shorts-social/0060_too_wobbly.mp4
+- Still (9:16 card frame, for a Story link sticker): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/8166d614fe916afc66e3fb28693f76463bc097fb/shorts-social/stills/0060_too_wobbly_cover.jpg
+- Full episode (answer at this moment): https://youtu.be/31wDXaQj2TM
+- Caption draft (EN): She thought her card was too wobbly to send. "I read it every time I open the fridge." 💛 Whole story on YouTube: Avery's Toolbelt TV
+- 中文: 她覺得卡片寫得歪歪的，不敢寄。「我每次開冰箱都會讀一次。」完整故事在 YouTube：Avery's Toolbelt TV。
+- Check: PASS, Claude 27 Dec: this Short is cleared (picture, look and flow read, 0 must-fix); its words are lines from the film.
+- Claude's posts (actual, with links; filled after the 22:35 check): planned: Facebook, Instagram, TikTok on 30 Dec 22:00 Taiwan (all three scheduled)
+
+### 0040 The Word She Skipped - Who caught Mom skipping a page?
+- ID: 0040-caught-v1 · sha aa2653eecc58
+- Clip (9:16, 25 s): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/8166d614fe916afc66e3fb28693f76463bc097fb/shorts-social/0040_mom_got_caught.mp4
+- Still (9:16 card frame, for a Story link sticker): https://raw.githubusercontent.com/meoscar/averystoolbelt-media/8166d614fe916afc66e3fb28693f76463bc097fb/shorts-social/stills/0040_mom_got_caught_cover.jpg
+- Full episode (answer at this moment): https://youtu.be/FJbUr2tOa0A
+- Caption draft (EN): When you skip a word at bedtime and your 5-year-old catches it. 📖 Whole story on YouTube: Avery's Toolbelt TV
+- 中文: 老實說，你有沒有偷偷跳過頁？完整故事在 YouTube：Avery's Toolbelt TV。
+- Check: PASS, Claude 27 Dec: this Short is cleared (picture, look and flow read, 0 must-fix); its words are lines from the film.
+- Claude's posts (actual, with links; filled after the 22:35 check): planned: Facebook, Instagram, TikTok on 29 Dec 22:00 Taiwan (all three scheduled)
 
 ### 0030 The Water Runs Clear - Why is the water cloudy when you wash rice?
 - ID: 0030-rice-v1 · sha 9faba61b9fca
@@ -35,7 +96,7 @@ Updated 2026-12-27 12:48 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 - Caption draft (EN): Why is the water cloudy when you wash rice? 🍚 Cold water, swirl, tip it out, again: every time, the water goes milky. Gus says it's milk. It isn't. So Avery keeps a jar of it on the windowsill to find out what it is. The answer is in the full episode on YouTube: Avery's Toolbelt TV, "The Water Runs Clear".
 - 中文: 洗米水為什麼白白濁濁的？答案在 YouTube：搜尋 Avery's Toolbelt TV。
 - Check: PASS, Claude 22 Dec. Facts: the answer is canon the_cloudy_water_is_starch_dust and is not stated; the caption does not say washing stops rice being sticky (that fact's R-1 flag). Safety: cold water only, Mom at the children's side at the sink; the glass jar is held and set on the sill by Mom (glass_grownup_hands); no rice cooker, plug or heat in the clip.
-- Claude's posts (actual, with links; filled after the 22:35 check): not planned any more: free for Muse (27 Dec)
+- Claude's posts (actual, with links; filled after the 22:35 check): spare: not planned on Claude's side; free for Muse to use
 
 ### 0006 The Chirp - Which smoke alarm is chirping?
 - ID: 0006-chirp-v1 · sha 217da08d2e99
@@ -45,7 +106,7 @@ Updated 2026-12-27 12:48 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 - Caption draft (EN): Which smoke alarm is chirping? 🔔 Two in the morning: one chirp, then a long nothing. Everybody points a different way. Avery says she's the best listener in the house (the grown-ups handle the alarm). The answer is in the full episode on YouTube: Avery's Toolbelt TV, "The Chirp".
 - 中文: 半夜偵煙器嗶一聲，到底是哪一個在叫？答案在 YouTube：搜尋 Avery's Toolbelt TV。
 - Check: PASS, Claude 22 Dec. Facts: canon smoke_alarm_chirp_is_a_warning (one chirp, then a long gap); the caption makes no lifespan or battery claim (smoke_alarm_ten_years). Safety: no ladder, battery or alarm in a child's hands in the clip; the family stands together in the hall with both parents; the alarm is the grown-ups' job.
-- Claude's posts (actual, with links; filled after the 22:35 check): not planned any more: free for Muse (27 Dec)
+- Claude's posts (actual, with links; filled after the 22:35 check): spare: not planned on Claude's side; free for Muse to use
 
 ### 0031 Too Much Salt - Can a potato take the salt out of soup?
 - ID: 0031-salt-v1 · sha 395635538a29
@@ -55,7 +116,7 @@ Updated 2026-12-27 12:48 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 - Caption draft (EN): Can a potato take the salt out of soup? 🥔 Everybody has heard the trick. Avery's mom has said it her whole life and never once tried it. So they test it together (the knife part is Mom's). The answer is in the full episode on YouTube: Avery's Toolbelt TV, "Too Much Salt".
 - 中文: 湯太鹹，放一顆馬鈴薯真的能把鹽吸出來嗎？答案在 YouTube：搜尋 Avery's Toolbelt TV。
 - Check: PASS, Claude 22 Dec. Facts: canon salt_does_not_come_back_out - the caption only says the potato trick is tested, never that it works (that fact's R-1 flag). Safety: the pot, the stove and the knife are Mom's ('the knife part's mine'); the children are at the sink end and the table, away from the range; Avery sits on her stool.
-- Claude's posts (actual, with links; filled after the 22:35 check): not planned any more: free for Muse (27 Dec)
+- Claude's posts (actual, with links; filled after the 22:35 check): spare: not planned on Claude's side; free for Muse to use
 
 ### 0026 The Sound in the Wall - What does a little brother need to hear?
 - ID: 0026-talking-v1 · sha 74adcf42bb3e
@@ -75,7 +136,7 @@ Updated 2026-12-27 12:48 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 - Caption draft (EN): "The stones took the water's room!" 🐦‍⬛ Stones sink, so how can they make the water go UP? Avery gets down low and looks. It's like when Gus sits in her chair: she has to go somewhere. So does the water.
 - 中文: 石頭丟進去，水為什麼會往上升？因為石頭把水的位子佔走了。完整故事在 YouTube：Avery's Toolbelt TV。
 - Check: PASS, Claude 26 Dec. GIVES the answer (d1224-07). Facts: canon the_crow_and_the_pitcher_is_real. Safety: the jar is the big plastic one, the stones are big and washed, Avery drops them at the table with Mom beside her; no stone near a mouth; the caption says a grown-up right there.
-- Claude's posts (actual, with links; filled after the 22:35 check): planned: Facebook, Instagram, TikTok on 27 Dec 22:00 Taiwan (all three scheduled)
+- Claude's posts (actual, with links; filled after the 22:35 check): 27 Dec Taiwan: Facebook 22:02 https://www.facebook.com/reel/1193986273026130/ ; Instagram 22:07 https://www.instagram.com/reel/DhdGVbxh0mv/ ; TikTok 22:04 https://www.tiktok.com/@averystoolbelt/video/7723983847695584564
 
 ### 0012 The Puddle - What is the puddle under the car?
 - ID: 0012-puddle-v2 · sha 26543f73f34a
@@ -95,7 +156,7 @@ Updated 2026-12-27 12:48 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 - Caption draft (EN): Why do some dumplings burst in the pot? 🥟 Gus's giant dumpling, Roger, goes pop. Then Avery's go in: thirty-one come out whole, and the rest are puddles. Was it the fold? (The pot is Kai's mom's job from start to finish.) The answer is in the full episode on YouTube: Avery's Toolbelt TV, "Sunday Dumplings".
 - 中文: 為什麼有些水餃一下鍋就破？答案在 YouTube：搜尋 Avery's Toolbelt TV。
 - Check: PASS, Claude 22 Dec. Facts: the answer is canon the_seal_holds_the_steam_in and is not stated in the caption; 'thirty-one come out whole' is said on screen. Safety: the pot and all the boiling are Kai's mom's; the children sit on stools at the far counter, away from the range (kid_free_zone_at_stove); no knife and nothing hot in a child's hands.
-- Claude's posts (actual, with links; filled after the 22:35 check): not planned any more: free for Muse (27 Dec), remade so that it gives the answer
+- Claude's posts (actual, with links; filled after the 22:35 check): spare: not planned on Claude's side; free for Muse to use
 
 ### Betsy's Bandage (Season 2 look) - Which dinosaur hides the scratch?
 - ID: betsy-dinosaur-v1 · sha 7b4259264aa7
@@ -141,6 +202,9 @@ Updated 2026-12-27 12:48 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 
 | published | video | link |
 |---|---|---|
+| 2026-12-27 | "Can the Horse Come In?" What's REALLY in the Wall? | Funny Kids Cartoon #Shorts (Short) | https://youtu.be/uxMik-poztA |
+| 2026-12-27 | "You Can't Read It Yet, and You Caught It." | Bedtime Story Cartoon for Kids #Shorts (Short) | https://youtu.be/LY3c6pKT3S4 |
+| 2026-12-27 | "I Yelled and Yelled. Nobody Came." Kai's First Supper at Ah-ma's | Kids Cartoon #Shorts (Short) | https://youtu.be/JpGMfpuBLdM |
 | 2026-12-26 | What's in the Wall? Gus Says It's a Horse · House #22 | The Sound in the Wall | Avery's Toolbelt (8 min) | https://youtu.be/v-7qpVTZY7c |
 | 2026-12-26 | Tick, tick, tick! What's stuck in the tire? #Shorts (Short) | https://youtu.be/oXYeLnH1cJM |
 | 2026-12-26 | What's in the wall? Gus says it's a HORSE | Funny Squirrel Cartoon for Kids #Shorts (Short) | https://youtu.be/UxFqC7xLCtw |
