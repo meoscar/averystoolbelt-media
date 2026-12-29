@@ -1,11 +1,11 @@
 # Avery's Toolbelt TV - hand-off for Muse
 
-Updated 2026-12-28 22:35 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1, Season 2, songs and music are all public again (owner, 24 Dec); link only the videos listed here.
+Updated 2026-12-29 22:36 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1, Season 2, songs and music are all public again (owner, 24 Dec); link only the videos listed here.
 
 ## YouTube numbers
 
-- Subscribers: 1 · total views (live counter): 74 · public videos: 91
-- Subscribers: 1 · total views (live counter): 72 · public videos: 88
+- Subscribers: 1 · total views (live counter): 75 · public videos: 100
+- Subscribers: 1 · total views (live counter): 75 · public videos: 100
 
 ## Claude's own posts (count them in the daily cap)
 
@@ -86,7 +86,7 @@ Updated 2026-12-28 22:35 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 - Caption draft (EN): When you skip a word at bedtime and your 5-year-old catches it. 📖 Whole story on YouTube: Avery's Toolbelt TV
 - 中文: 老實說，你有沒有偷偷跳過頁？完整故事在 YouTube：Avery's Toolbelt TV。
 - Check: PASS, Claude 27 Dec: this Short is cleared (picture, look and flow read, 0 must-fix); its words are lines from the film.
-- Claude's posts (actual, with links; filled after the 22:35 check): planned: Facebook, Instagram, TikTok on 29 Dec 22:00 Taiwan (all three scheduled)
+- Claude's posts (actual, with links; filled after the 22:35 check): POSTED 29 Dec, Taiwan time: Facebook 22:04 https://www.facebook.com/reel/4290033887795041/ | TikTok 22:06 https://tiktok.com/@averystoolbelt/video/7724726812261108993 | Instagram 22:13 https://www.instagram.com/reel/DhiQUcKhEAd/
 
 ### 0030 The Water Runs Clear - Why is the water cloudy when you wash rice?
 - ID: 0030-rice-v1 · sha 9faba61b9fca
@@ -202,6 +202,15 @@ Updated 2026-12-28 22:35 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 
 | published | video | link |
 |---|---|---|
+| 2026-12-29 | "I'm sorry." "Never be sorry for yelling for me." | Kids Cartoon #Shorts (Short) | https://youtu.be/p2jbGV-jY4c |
+| 2026-12-29 | Why Does Pasta Water Boil Over? The Wrong Pot · Kitchen #6 | A Kitchen Science Story (9 min) | https://youtu.be/mdVKSZ6PO7A |
+| 2026-12-29 | Power Out! A Funny Bedtime Story · House #23 | The Night Gus Was the Fridge | Avery's Toolbelt (8 min) | https://youtu.be/mUmrLUGyUx4 |
+| 2026-12-29 | Taiwanese Snacks for Kids: What Ah-ma Sends · Kitchen #8 | Sense of Smell for Preschoolers (10 min) | https://youtu.be/YEHK1Sn8O2k |
+| 2026-12-29 | "I Said Look, Dad." "You Did. I'm Sorry." | Kids Cartoon (Short) | https://youtu.be/Vqawue1r6TY |
+| 2026-12-29 | His Name Is Roger. He's a Dumpling. Uh-oh. | Funny Kids Cartoon #Shorts (Short) | https://youtu.be/VQjhCjk80bY |
+| 2026-12-29 | "I hate this. It's too quiet." When Mom can't sleep, either | Bedtime Story for Kids #Shorts (Short) | https://youtu.be/J-U6xQJYF8g |
+| 2026-12-29 | The power's OUT. So who said HELLO?! | Funny Kids Cartoon #Shorts (Short) | https://youtu.be/FSLUDQ063ME |
+| 2026-12-29 | "Shut the door! You're letting the cold out!" Gus IS the fridge | Funny Kids Cartoon #Shorts (Short) | https://youtu.be/1rPYNW00eAI |
 | 2026-12-28 | What's Beeping at 2 in the Morning? Listen at the Doors | Funny Kids Cartoon #Shorts (Short) | https://youtu.be/tEca_apz9G8 |
 | 2026-12-28 | "Mine looks like a baby made it." Then she sees her grandma's fridge | Kids Cartoon #Shorts (Short) | https://youtu.be/ilabEn6409Q |
 | 2026-12-28 | "Okay. We Wait for Gus." Saying Good Night to an Old Car | Kids Cartoon #Shorts (Short) | https://youtu.be/7AzllbcTngE |
