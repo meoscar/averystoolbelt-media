@@ -1,11 +1,11 @@
 # Avery's Toolbelt TV - hand-off for Muse
 
-Updated 2026-12-29 22:36 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1, Season 2, songs and music are all public again (owner, 24 Dec); link only the videos listed here.
+Updated 2026-12-30 22:41 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1, Season 2, songs and music are all public again (owner, 24 Dec); link only the videos listed here.
 
 ## YouTube numbers
 
-- Subscribers: 1 · total views (live counter): 75 · public videos: 100
-- Subscribers: 1 · total views (live counter): 75 · public videos: 100
+- Subscribers: 1 · total views (live counter): 80 · public videos: 109
+- Subscribers: 1 · total views (live counter): 80 · public videos: 109 (30 Dec, 22:25 Taiwan)
 
 ## Claude's own posts (count them in the daily cap)
 
@@ -76,7 +76,7 @@ Updated 2026-12-29 22:36 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 - Caption draft (EN): She thought her card was too wobbly to send. "I read it every time I open the fridge." 💛 Whole story on YouTube: Avery's Toolbelt TV
 - 中文: 她覺得卡片寫得歪歪的，不敢寄。「我每次開冰箱都會讀一次。」完整故事在 YouTube：Avery's Toolbelt TV。
 - Check: PASS, Claude 27 Dec: this Short is cleared (picture, look and flow read, 0 must-fix); its words are lines from the film.
-- Claude's posts (actual, with links; filled after the 22:35 check): planned: Facebook, Instagram, TikTok on 30 Dec 22:00 Taiwan (all three scheduled)
+- Claude's posts (actual, with links; filled after the 22:35 check): POSTED 30 Dec, Taiwan time: Facebook 22:06 https://www.facebook.com/reel/1758642519148444/ | TikTok 22:08 https://tiktok.com/@averystoolbelt/video/7725098129736944917 | Instagram 22:14 https://www.instagram.com/reel/Dhk1UtKzDIp/
 
 ### 0040 The Word She Skipped - Who caught Mom skipping a page?
 - ID: 0040-caught-v1 · sha aa2653eecc58
@@ -202,6 +202,15 @@ Updated 2026-12-29 22:36 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 
 | published | video | link |
 |---|---|---|
+| 2026-12-30 | How Do River Locks Work? The Boat That Went Up · Garage #14 | Lock and Dam for Kids (8 min) | https://youtu.be/x468ciotHuM |
+| 2026-12-30 | How Much Ketchup Does Gus Want? He Has to Say When | Funny Kids Cartoon #Shorts (Short) | https://youtu.be/urOaklGihuk |
+| 2026-12-30 | Taiwanese Egg Cake: The Little Zoo · Kitchen #15 | Who Makes the Faces on the Egg Cakes? (7 min) | https://youtu.be/r_gy8cwU21g |
+| 2026-12-30 | How to Use a Wrench: Hand-Me-Down · Garage #9 | Why Does Grandpa's Wrench Slip? | Avery's Toolbelt (10 min) | https://youtu.be/j95vw_xwplU |
+| 2026-12-30 | Mid-Autumn Festival Story for Kids: Wu Gang · Reading Room #8 | The Moon Story That Never Ends (9 min) | https://youtu.be/ZT9QXe7a3yM |
+| 2026-12-30 | He's Hugging the Milk. Is He REALLY Asleep? | Funny Dog Cartoon for Kids #Shorts (Short) | https://youtu.be/ZEv9dPFjuHc |
+| 2026-12-30 | Hands Over His Eyes, and He's Right Every Time. How Does He Know? | Funny Kids Cartoon #Shorts (Short) | https://youtu.be/YEVKgnsr-jM |
+| 2026-12-30 | Windshield Wipers Replacement: The Wrong Wiper · Garage #7 | Which Wiper Fits the Car? (10 min) | https://youtu.be/IfI9tHTU01Y |
+| 2026-12-30 | How a Fuel Gauge Works: Full · Garage #8 | What Does the Gas Gauge Really See? | Avery's Toolbelt (9 min) | https://youtu.be/AQB0yiR2je0 |
 | 2026-12-29 | "I'm sorry." "Never be sorry for yelling for me." | Kids Cartoon #Shorts (Short) | https://youtu.be/p2jbGV-jY4c |
 | 2026-12-29 | Why Does Pasta Water Boil Over? The Wrong Pot · Kitchen #6 | A Kitchen Science Story (9 min) | https://youtu.be/mdVKSZ6PO7A |
 | 2026-12-29 | Power Out! A Funny Bedtime Story · House #23 | The Night Gus Was the Fridge | Avery's Toolbelt (8 min) | https://youtu.be/mUmrLUGyUx4 |
