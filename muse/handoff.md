@@ -1,19 +1,18 @@
 # Avery's Toolbelt TV - hand-off for Muse
 
-Updated 2026-12-30 22:41 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1, Season 2, songs and music are all public again (owner, 24 Dec); link only the videos listed here.
+Updated 2026-12-31 22:38 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1, Season 2, songs and music are all public again (owner, 24 Dec); link only the videos listed here.
 
 ## YouTube numbers
 
-- Subscribers: 1 · total views (live counter): 80 · public videos: 109
-- Subscribers: 1 · total views (live counter): 80 · public videos: 109 (30 Dec, 22:25 Taiwan)
+- Subscribers: 1 · total views (live counter): 83 · public videos: 117
+- Read live on 31 Dec, 22:39 Taiwan
 
 ## Claude's own posts (count them in the daily cap)
 
 - One launch Reel per newly public episode on Facebook and on Instagram, and one TikTok, at **22:00 Taiwan (08:00 US Central)**. Keep your own posts at least 3 hours away from 22:00 (e.g. before 19:00 or after 01:00 Taiwan). At 22:35 Claude checks they really went out and writes the links under each clip below; a post that failed is said here and on PR #35.
 
-## First week (23 Dec-3 Jan): one clip a day; Claude posts it at 22:00 Taiwan on Facebook, Instagram and TikTok; Muse may reuse each clip on Threads and in Stories with its own hook, at least 3 h away
+## Planned (24 Dec-3 Jan): one clip a day; Claude posts it at 22:00 Taiwan on Facebook, Instagram and TikTok; Muse may reuse each clip on Threads and in Stories with its own hook, at least 3 h away
 
-- **Wed 23 Dec** · 0042 The Long Word · "How many claps in Pachycephalosaurus?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/70d3f836b27c3ca19ed771dd1091cc57ff2a47c7/shorts-social/0042_claps_social_answer_card.mp4 · full episode: https://youtu.be/_hI8FH4K8Fs?t=349
 - **Thu 24 Dec** · 0019 The Draft · "Why is the floor so cold in winter?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/be5a50e1dd65a55a9c6857ab16c911c625f9621a/shorts-social/0019_draft_social_answer_card.mp4 · full episode: https://youtu.be/MHb_YEi6384?t=433
 - **Fri 25 Dec** · Betsy's Bandage (Season 2 look) · "Which dinosaur hides the scratch?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/1119ad3f4e7c586fb83dd71003d7ae9a137fd13b/shorts-social/betsy_dinosaur_answer.mp4 · full episode: https://youtu.be/R8oDxoCIFx8
 - **Sat 26 Dec** · 0012 The Puddle · "What is the puddle under the car?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/56e3e71057d3e5e1d5a1ef4324edb2c4853dc2fa/shorts-social/0012_puddle_answer.mp4 · full episode: https://youtu.be/Oc5d177uqYY
@@ -66,7 +65,7 @@ Updated 2026-12-30 22:41 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 - Caption draft (EN): He made one dumpling bigger than everybody else's and named it Roger. 🥟 Then Roger went in the pot. Whole story on YouTube: Avery's Toolbelt TV
 - 中文: 他包了一顆比大家都大的水餃，還幫它取名叫 Roger。完整故事在 YouTube：Avery's Toolbelt TV。
 - Check: PASS, Claude 27 Dec: this Short is cleared (picture, look and flow read, 0 must-fix); its words are lines from the film.
-- Claude's posts (actual, with links; filled after the 22:35 check): planned: Facebook, Instagram, TikTok on 31 Dec 22:00 Taiwan (all three scheduled)
+- Claude's posts (actual, with links; filled after the 22:35 check): POSTED 31 Dec, Taiwan time: Facebook 22:06 https://www.facebook.com/reel/29459001147103004/ | TikTok 22:08 https://tiktok.com/@averystoolbelt/video/7725469491961826566 | Instagram 22:16 https://www.instagram.com/reel/DhnaLRFqdOg/
 
 ### 0060 The Biggest Thank You - Is her card too wobbly to send?
 - ID: 0060-wobbly-v1 · sha b6fd13359351
@@ -202,6 +201,14 @@ Updated 2026-12-30 22:41 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 
 | published | video | link |
 |---|---|---|
+| 2026-12-31 | BRRRP! Did the Dough Just Burp? Dad Blames the Chair. | Funny Kids Cartoon #Shorts (Short) | https://youtu.be/xPEcb1i92rE |
+| 2026-12-31 | Dad Tried On a Tiny Paper Hat. Where Did It Go? | Funny Kids Cartoon #Shorts (Short) | https://youtu.be/l6u-KRREIdI |
+| 2026-12-31 | Where Is Spec Hiding? You Have to Turn the Page | Kids Cartoon #Shorts (Short) | https://youtu.be/idicTnSJcOs |
+| 2026-12-31 | He's on Freezer Duty: "It Has NOT Popped." Will It? | Funny Kids Cartoon #Shorts (Short) | https://youtu.be/hr-nhJrZJLI |
+| 2026-12-31 | We Named Our Dough Bob. How Big Will Bob Get? | Why Does Bread Rise? | Funny Kids Cartoon (9 min) | https://youtu.be/LxhacA9F2Ro |
+| 2026-12-31 | "Shh. He's Sleeping." Who Is Cloud? | Kids Cartoon #Shorts (Short) | https://youtu.be/Etf-yaFNv38 |
+| 2026-12-31 | "Heels down, Bob." But Bob Is Dough! Whose Boots Went THUMP? | Funny Kids Cartoon #Shorts (Short) | https://youtu.be/1fLDkYVpKQA |
+| 2026-12-31 | Gus Named the Dough Bob. Now It's Suppertime. "Is Bob sad?" | Kids Cartoon About Feelings #Shorts (Short) | https://youtu.be/1HD43vcQBgY |
 | 2026-12-30 | How Do River Locks Work? The Boat That Went Up · Garage #14 | Lock and Dam for Kids (8 min) | https://youtu.be/x468ciotHuM |
 | 2026-12-30 | How Much Ketchup Does Gus Want? He Has to Say When | Funny Kids Cartoon #Shorts (Short) | https://youtu.be/urOaklGihuk |
 | 2026-12-30 | Taiwanese Egg Cake: The Little Zoo · Kitchen #15 | Who Makes the Faces on the Egg Cakes? (7 min) | https://youtu.be/r_gy8cwU21g |
