@@ -5,7 +5,6 @@ Updated 2027-01-01 22:38 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 ## YouTube numbers
 
 - Subscribers: 1 · total views (live counter): 85 · public videos: 124
-- Subscribers: 1 · total views (live counter): 85 · public videos: 124
 - Read live on 1 Jan, 22:38 Taiwan
 
 ## Claude's own posts (count them in the daily cap)
