@@ -1,19 +1,19 @@
 # Avery's Toolbelt TV - hand-off for Muse
 
-Updated 2026-12-31 22:38 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1, Season 2, songs and music are all public again (owner, 24 Dec); link only the videos listed here.
+Updated 2027-01-01 22:38 Taiwan by Claude. Rules: the plan amendment (A-I) and brand/TEAM.md (no owner approval per batch). Season 1, Season 2, songs and music are all public again (owner, 24 Dec); link only the videos listed here.
 
 ## YouTube numbers
 
-- Subscribers: 1 · total views (live counter): 83 · public videos: 117
-- Read live on 31 Dec, 22:39 Taiwan
+- Subscribers: 1 · total views (live counter): 85 · public videos: 124
+- Subscribers: 1 · total views (live counter): 85 · public videos: 124
+- Read live on 1 Jan, 22:38 Taiwan
 
 ## Claude's own posts (count them in the daily cap)
 
 - One launch Reel per newly public episode on Facebook and on Instagram, and one TikTok, at **22:00 Taiwan (08:00 US Central)**. Keep your own posts at least 3 hours away from 22:00 (e.g. before 19:00 or after 01:00 Taiwan). At 22:35 Claude checks they really went out and writes the links under each clip below; a post that failed is said here and on PR #35.
 
-## Planned (24 Dec-3 Jan): one clip a day; Claude posts it at 22:00 Taiwan on Facebook, Instagram and TikTok; Muse may reuse each clip on Threads and in Stories with its own hook, at least 3 h away
+## Planned (25 Dec-3 Jan): one clip a day; Claude posts it at 22:00 Taiwan on Facebook, Instagram and TikTok; Muse may reuse each clip on Threads and in Stories with its own hook, at least 3 h away
 
-- **Thu 24 Dec** · 0019 The Draft · "Why is the floor so cold in winter?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/be5a50e1dd65a55a9c6857ab16c911c625f9621a/shorts-social/0019_draft_social_answer_card.mp4 · full episode: https://youtu.be/MHb_YEi6384?t=433
 - **Fri 25 Dec** · Betsy's Bandage (Season 2 look) · "Which dinosaur hides the scratch?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/1119ad3f4e7c586fb83dd71003d7ae9a137fd13b/shorts-social/betsy_dinosaur_answer.mp4 · full episode: https://youtu.be/R8oDxoCIFx8
 - **Sat 26 Dec** · 0012 The Puddle · "What is the puddle under the car?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/56e3e71057d3e5e1d5a1ef4324edb2c4853dc2fa/shorts-social/0012_puddle_answer.mp4 · full episode: https://youtu.be/Oc5d177uqYY
 - **Sun 27 Dec** · 0048 The Crow and the Pitcher · "Why does the water go up?" · clip: https://raw.githubusercontent.com/meoscar/averystoolbelt-media/eb488a7d7cda237da5da94e5ede0bdc68e6347bc/shorts-social/0048_crow_answer.mp4 · full episode: https://youtu.be/h48GYuX8Qf8
@@ -55,7 +55,7 @@ Updated 2026-12-31 22:38 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 - Caption draft (EN): He yelled "SUPPER!" and nobody came. Then his grandma tried the word. 💛 Whole story on YouTube: Avery's Toolbelt TV
 - 中文: 「我喊了又喊，都沒有人來。」後來，阿嬤自己說了那個字。完整故事在 YouTube：Avery's Toolbelt TV。
 - Check: PASS, Claude 27 Dec: this Short is cleared (picture, look and flow read, 0 must-fix); its words are lines from the film.
-- Claude's posts (actual, with links; filled after the 22:35 check): planned: Facebook, Instagram, TikTok on 1 Jan 22:00 Taiwan (all three scheduled)
+- Claude's posts (actual, with links; filled after the 22:35 check): POSTED 1 Jan, Taiwan time: Facebook 22:06 https://www.facebook.com/reel/2197018871177213/ | TikTok 22:07 https://tiktok.com/@averystoolbelt/video/7725840288584879368 | Instagram 22:15 https://www.instagram.com/reel/Dhp_GyTPtpx/
 
 ### 0032 Sunday Dumplings - What happens to a dumpling named Roger?
 - ID: 0032-roger-v1 · sha 5b24e3dc8048
@@ -201,6 +201,15 @@ Updated 2026-12-31 22:38 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 
 | published | video | link |
 |---|---|---|
+| 2027-01-01 | How Did a Bike Fix the Sink? | A Grandpa Story for Kids #Shorts (Short) | https://youtu.be/p8OoxfdRKNo |
+| 2027-01-01 | What Comes After Two? | Funny Counting Cartoon for Kids #Shorts (Short) | https://youtu.be/kuYSwiX0_S0 |
+| 2027-01-01 | Which Washer Will Squish? | Simple Science for Kids #Shorts (Short) | https://youtu.be/iW0rRTrZ0QI |
+| 2027-01-01 | One, Two... 400?! | Why Does the Faucet Drip? | Funny Kids Cartoon | Avery's Toolbelt (7 min) | https://youtu.be/MLmN5AjkL1Y |
+| 2027-01-01 | "Nobody Touches." What Is He Guarding in There? | Funny Kids Cartoon #Shorts (Short) | https://youtu.be/KIwVER_kYC4 |
+| 2027-01-01 | What’s in the Dog Tub? | Funny Dog Cartoon for Kids #Shorts (Short) | https://youtu.be/HaoSesSEgmM |
+| 2027-01-01 | Does Dad’s Toolbox Need a Shoe? | Funny Kids Cartoon #Shorts (Short) | https://youtu.be/Bqb0xqj3TGM |
+| 2027-01-01 | Why Does the Water Go Up? He Says the Stones Are Drinking It | Kids Cartoon #Shorts (Short) | https://youtu.be/3guXnVsamQI |
+| 2027-01-01 | "Works on My Face." Where Will Gus Point It Next? | Funny Kids Cartoon #Shorts (Short) | https://youtu.be/04LrBnFku_U |
 | 2026-12-31 | BRRRP! Did the Dough Just Burp? Dad Blames the Chair. | Funny Kids Cartoon #Shorts (Short) | https://youtu.be/xPEcb1i92rE |
 | 2026-12-31 | Dad Tried On a Tiny Paper Hat. Where Did It Go? | Funny Kids Cartoon #Shorts (Short) | https://youtu.be/l6u-KRREIdI |
 | 2026-12-31 | Where Is Spec Hiding? You Have to Turn the Page | Kids Cartoon #Shorts (Short) | https://youtu.be/idicTnSJcOs |
@@ -248,8 +257,6 @@ Updated 2026-12-31 22:38 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 | 2026-12-25 | Dryer Not Drying Clothes? The Full Basket · House #5 | Where Does the Wet Go? | Avery's Toolbelt (10 min) | https://youtu.be/7Iqg7BjlW5Y |
 | 2026-12-25 | Why Did the Red Shovel Turn Orange? | Why Metal Rusts, for Kids (Short) | https://youtu.be/5oCY5LYxBN4 |
 | 2026-12-25 | Which Dinosaur Is the Real One? | Car Cartoon for Kids (Short) | https://youtu.be/19_jwhZCFi8 |
-| 2026-12-24 | Why Does the Faucet Drip? · House #21 | Grandpa's Fix | Avery's Toolbelt (7 min) | https://youtu.be/poIUv5ifodg |
-| 2026-12-24 | Little drips, big drips... what's in the dog tub? | Funny Cartoon for Toddlers #Shorts (Short) | https://youtu.be/bFv9p3wvo7o |
 | 2026-12-24 | What's on Gus's face? | Funny Cartoon for Toddlers #Shorts (Short) | https://youtu.be/W2Jsev-xtNk |
 | 2026-12-24 | Seven cushions, seven pieces, one very long word | Dinosaur Names for Kids #Shorts (Short) | https://youtu.be/NsGk1WPZXl8 |
 | 2026-12-24 | Lunch Box Story: The Lunchbox · Kitchen #1 | Soy Sauce Eggs With a Friend | Avery's Toolbelt (10 min) | https://youtu.be/NRAp_BcSUh4 |
@@ -288,14 +295,14 @@ Updated 2026-12-31 22:38 Taiwan by Claude. Rules: the plan amendment (A-I) and b
 | 2026-12-21 | Cozy Cafe Jazz for Kids & Families | Snowy Cafe Morning | 1 Hour | Avery's Toolbelt (60 min) | https://youtu.be/W6_r8Q9UTIU |
 | 2026-12-21 | Bedtime Music for Kids to Sleep | 1 Hour of Snowy Night Lullabies | Avery's Toolbelt (60 min) | https://youtu.be/F4j7rj7GSAg |
 | 2026-12-20 | Twinkle Twinkle Little Star | Bedtime Nursery Rhyme | Kids Songs (Short) | https://youtu.be/zPffe4wk9-I |
+| 2026-12-20 | Twinkle Twinkle Little Star | Bedtime Nursery Rhyme | Kids Songs (Short) | https://youtu.be/zPffe4wk9-I |
 | 2026-12-20 | Dry Brine Turkey: Two Grandmothers · Kitchen #9 | Why Salt the Turkey Early? | Avery's Toolbelt (9 min) | https://youtu.be/lyhoDvrmnIg |
 | 2026-12-20 | Reading Aloud for Kids: Out Loud · Reading Room #6 | Where Do You Stop? | Avery's Toolbelt (10 min) | https://youtu.be/gBqGzYZJqmc |
 | 2026-12-20 | Puppy Song for Kids: One Cold Nose | Snuggle Time Nursery Rhyme | Kids Songs (Short) | https://youtu.be/cWIB2jBggOY |
-| 2026-12-20 | Gus Keeps Fixing the Little Snowman. Where Did He Go? | Snowman Story for Kids #Shorts (Short) | https://youtu.be/Ws4kBx0soX8 |
+| 2026-12-20 | Puppy Song for Kids: One Cold Nose | Snuggle Time Nursery Rhyme | Kids Songs (Short) | https://youtu.be/cWIB2jBggOY |
 | 2026-12-20 | Where's Betsy? The Car Is Under a Snow Hill! | Snow Story for Kids #Shorts (Short) | https://youtu.be/ROFcXpg-TSU |
 | 2026-12-20 | Cold Sesame Noodles: Cold Noodles · Kitchen #7 | Taiwanese Noodles for a Hot Day | Avery's Toolbelt (10 min) | https://youtu.be/QlZWvz9EBrc |
 | 2026-12-20 | What to Do If You Smell Gas: Somebody Smells Gas · House #6 | Everybody Outside! | Avery's Toolbelt (11 min) | https://youtu.be/KfXEoeN3MOc |
-| 2026-12-20 | A Visitor With a Light on His Head... and Dad's Boots? | A Christmas Carol for Kids #Shorts (Short) | https://youtu.be/6LCFeIVBclc |
 | 2026-12-19 | Washing Rice Until Clear: The Water Runs Clear · Kitchen #3 | Why Do We Wash Rice? (10 min) | https://youtu.be/vtaYmrSu7Ow |
 | 2026-12-19 | Torque Wrench for Kids: Two Ways to Tighten · Garage #10 | How Tight Is Enough? | Avery's Toolbelt (10 min) | https://youtu.be/hKfQSILgaoA |
 | 2026-12-19 | Fire Safety for Preschoolers: Two Minutes · House #3 | Practicing a Family Fire Drill (9 min) | https://youtu.be/bCrICPHvLEw |
